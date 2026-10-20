@@ -34,7 +34,7 @@ Ed Blockley (EB), David Schroeder (DSc), Davi Mignac (DM), Daniel Lea (DL), Dave
 
 The GOSI10.beta.5 sea-ice updates included: 
 - Rothrock ice-strength scheme replacing the Hibler scheme. 
-- Transition from EVP to Adaptive EVP (aEVP) rheology. 
+- Transition from EVP to adaptive EVP (aEVP) rheology. 
 - Landfast-ice representation. 
 - Additional tuning changes and bug fixes.  
 
@@ -45,12 +45,12 @@ Key Findings
 - NEMO 5.0.2 and RK3 upgrades were ruled out as the primary cause.  
 
 Working Hypothesis from analysis:
-- Salinity increases in the Greenland-Iceland-Norwegian (GIN) Seas trigger deeper convection. 
+- Salinity increases in the Greenland-Iceland-Norwegian (GIN) Seas trigger deep convection. 
 - This strengthens AMOC through positive feedbacks involving heat and salt transport. 
 - Labrador Sea changes appear to be a response to AMOC changes, rather than the initial trigger. 
 - The system may be near an AMOC stability threshold where relatively small perturbations generate large responses.  
 
-Agreed Next Steps: 
+Suggested Next Steps: 
 - Investigate the source of early salinity increases in the GIN Seas. 
 - Analyse temperature and salinity changes throughout the water column. 
 - Examine Fram Strait and East Greenland Current transports. 
@@ -119,9 +119,7 @@ More testing is needed before any operational adoption.
 Continue investigating runoff spreading parameters and stability before considering inclusion in a future release. 
  
 ## Actions 
-- Investigate GIN Seas salinity source and AMOC trigger mechanism.  (Met Office)
-- Analyse Fram Strait and East Greenland freshwater/ice transport. (Met Office) 
-- Evaluate regional sea-ice budgets and transport diagnostics. (EF)  
+- Continue to investigate GIN Seas salinity source and AMOC trigger mechanisms.  (Met Office)
 - Proceed with GOSI10.beta.6-ORCA025 release. (IA)
 - Obtain and assess ECMWF bathymetry products.  (DS)
 - Continue RK3 timestep optimisation studies in ORCA12.  (Met Office)
