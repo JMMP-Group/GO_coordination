@@ -102,7 +102,7 @@ Preliminary Conclusions
    - MLF (~7.5 min timestep): ~35 min/month simulation. 
    - RK3 (10 min timestep): ~24 min/month simulation.  
 
-#### River Runoff Forcing (JRA55) (CG), see [issue#47](https://github.com/JMMP-Group/GO_coordination/issues/47)
+#### River Runoff Forcing (JRA55) (CG), see [issue#21](https://github.com/JMMP-Group/GO_coordination/issues/21)
 
 CG tested replacing existing climatological runoff fields with JRA55-derived runoff forcing. See relevant issue for detailed findings.
 
@@ -117,7 +117,9 @@ Findings
 Recommendation 
 More testing is needed before any operational adoption.  
 Continue investigating runoff spreading parameters and stability before considering inclusion in a future release. 
- 
+
+PS: (Revised results) We realised that key_RK3 was missing from the previous configuration. With RK3 correctly enabled, the results are now clear: more freshwater leads to a weaker AMOC. As we can now understand and explain the response, we are happy to recommend implementing JRA-55 runoff with 200 km spreading.
+
 ## Actions 
 - Continue to investigate GIN Seas salinity source and AMOC trigger mechanisms.  (Met Office)
 - Proceed with GOSI10.beta.6-ORCA025 release. (IA)
