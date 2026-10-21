@@ -121,6 +121,8 @@ Continue investigating runoff spreading parameters and stability before consider
 PS: (Revised results) We realised that key_RK3 was missing from the previous configuration. With RK3 correctly enabled, the results are now clear: more freshwater leads to a weaker AMOC. As we can now understand and explain the response, we are happy to recommend implementing JRA-55 runoff with 200 km spreading.
 
 ## Actions 
+- Check eddy viscosity files and share with DS. (AB) _Carry forward_
+- Test corrected eddy viscosity files (provided by AB) with the acceleration spin-up. (DS) _Carry forward_
 - Continue to investigate GIN Seas salinity source and AMOC trigger mechanisms.  (Met Office)
 - Proceed with GOSI10.beta.6-ORCA025 release. (IA)
 - Obtain and assess ECMWF bathymetry products.  (DS)
